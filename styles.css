@@ -1,40 +1,60 @@
 /* Global */
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6,
-p,
-li,
-a {
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
   font-family: "Montserrat", sans-serif;
   color: #404040;
+  font-size: 1.6rem;
+  line-height: 1.4;
 }
 
 h1 {
-  font-size: 35px;
+  font-size: 3.32rem;
+  line-height: 1;
   font-weight: 600;
 }
 
 h2 {
-  font-size: 35px;
+  font-size: 2.76rem;
+  line-height: 1.1;
   font-weight: 400;
-}
-
-p {
-  font-size: 16px;
 }
 
 strong {
   font-weight: 600;
 }
 
+ul {
+  list-style: none;
+}
+
+.secao {
+  padding: 7.63rem 2rem;
+}
+
+.container {
+  max-width: 100rem;
+  margin: 0 auto;
+}
+
 .botao {
-  font-size: 24px;
+  display: inline-block;
+  font-size: 2.4rem;
   font-weight: 700;
   text-decoration: none;
+  border-radius: 3rem;
+  padding: 0.65rem 2.5rem;
+  color: white;
+  box-shadow: 0 0.21rem 0.4rem rgba(0, 0, 0, 0.1);
 }
 
 .realce-semibold {
@@ -43,26 +63,117 @@ strong {
 
 /* Cabeçalho */
 
+.cabecalho {
+  position: sticky;
+  top: 0;
+  left: 0;
+  background-color: white;
+  padding: 1.6rem 3.12rem;
+  box-shadow: 0 0.21rem 0.8rem rgba(0, 0, 0, 0.15);
+}
+
+/*Temporario*/
+nav {
+  display: none;
+}
+
 .item-lista-cabecalho a {
   color: #112e61;
-  font-size: 14px;
+  font-size: 1.4rem;
   text-transform: uppercase;
   text-decoration: none;
   font-weight: 600;
 }
 
+.item-lista-cabecalho a:hover,
+.item-lista-cabecalho a:active {
+  color: #f60;
+}
+
+.item-lista-cabecalho.contem-filhos::after {
+  content: "\2bc6";
+}
+
 /* Seção Hero */
 
+.secao-hero {
+  background-image: url(https://www.hashtagtreinamentos.com/wp-content/uploads/2022/06/BACKGROUN-banner-01.png);
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.hero-botao {
+  background-image: linear-gradient(180deg, #ff645e, #ff9253);
+  border-bottom: solid 0.4rem #993c38;
+  border-right: solid 0.4rem #993c38;
+}
+
+.hero-botao:hover {
+  background-color: #ff9253;
+  background-image: none;
+  border-bottom: solid 0.4rem #ff9253;
+  border-right: solid 0.4rem #ff9253;
+}
+
 .hero-paragrafo {
-  font-size: 19px;
+  font-size: 1.92rem;
+  line-height: 1.3;
+}
+
+.iframe-video {
+  display: none;
+  aspect-ratio: 16/9;
+  width: 42rem;
+  border-radius: 2.5rem;
 }
 
 /* Conteúdos Gratuitos */
 
-/* .gratuito-h2 {
-  font-weight: 400;
-  font-size: 35px;
-} */
+.secao-conteudos {
+  background-image: url(https://www.hashtagtreinamentos.com/wp-content/uploads/2022/06/BACKGROUN-banner-02.png);
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.caixa-cursos-hashtag {
+  position: relative;
+  box-shadow: inset 0 0 0.8rem 0.1rem rgba(0, 0, 0, 0.15);
+  border-radius: 2.5rem;
+  padding: 2rem;
+}
+
+.caixa-gratuito-h3 {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  display: inline-block;
+  padding: 0.42rem 1.6rem;
+  background-image: linear-gradient(90deg, #aa56e6, #6d42b9);
+  color: white;
+  border-radius: 1rem;
+  transform: rotate(-3deg) translate(-50%, -50%);
+  box-shadow: 0 0.21rem 0.4rem rgba(0, 0, 0, 0.15);
+}
+
+.circulo-logo-curso {
+  display: inline-block;
+  background-color: #e7e7e7;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0.4rem 0.2rem rgba(0, 0, 0, 0.15);
+  padding: 1.02rem;
+  width: 4.5rem;
+  height: 4.5rem;
+}
+
+.circulo-logo-curso img {
+  width: 100%;
+}
+
+.img-conteudos {
+  width: 44rem;
+}
 
 .gratuito-realce {
   color: #7a40be;
@@ -70,37 +181,45 @@ strong {
 }
 
 .gratuito-h3 {
-  font-size: 23px;
+  font-size: 2.3rem;
   font-weight: 700;
 }
 
-.gratuito-link-lista {
-  font-size: 19px;
+.gratuito-link-lista:link,
+.gratuito-link-lista:visited {
+  display: inline-block;
+  padding: 0.42rem 3.12rem;
+  background-color: #eee;
+  border-radius: 2.5rem;
+  box-shadow: inset 0 0 0.4rem 0.2rem rgba(0, 0, 0, 0.15);
+  font-size: 1.92rem;
   text-decoration: none;
+  color: inherit;
+}
+
+.gratuito-link-lista:hover,
+.gratuito-link-lista:active {
+  text-decoration: underline;
+}
+
+.gratuito-link-lista img {
+  width: 1.8rem;
 }
 
 /* Seção Diferenciais */
 
-/* .diferenciais-h2 {
-  font-size: 35px;
-  font-weight: 400;
-} */
-
-/* .diferenciais-h2 strong {
-  font-weight: 600;
-} */
-
 .diferenciais-p {
-  font-size: 19px;
+  font-size: 1.92rem;
 }
+
 .diferenciais-h3 {
   color: #005e88;
-  font-size: 24px;
+  font-size: 2.4rem;
   font-weight: 600;
 }
 
 .diferenciais-h3-empresas {
-  font-size: 35px;
+  font-size: 3.5rem;
   font-weight: 400;
 }
 
@@ -112,16 +231,10 @@ strong {
 
 /* Seção O que falam */
 
-/* .oquefalam-realce {
-  font-weight: 600;
-} */
-
-/* Seção Na Mídia */
-
 /* Seção Blog */
 
 .blog-postadoem {
-  font-size: 15px;
+  font-size: 1.5rem;
 }
 
 .blog-postadoem a {
@@ -131,24 +244,20 @@ strong {
 }
 
 .blog-titulopost {
-  font-size: 24px;
+  font-size: 2.4rem;
   font-weight: 600;
   text-decoration: none;
 }
 
 .blog-descricaopost {
-  font-size: 17px;
+  font-size: 1.7rem;
 }
 
 /* Seção Ajuda */
 
-/* .comoajudar-realce {
-  font-weight: 600;
-} */
-
 .comoajudar-lista,
 .comoajudar-paragrafo {
-  font-size: 19px;
+  font-size: 1.92rem;
 }
 
 .comoajudar-lista a,
@@ -161,26 +270,20 @@ strong {
   font-weight: 600;
 }
 
-/* Seção Minicurso */
-
-/* .minicurso-realce {
-  font-weight: 600;
-} */
-
 /* RODAPÉ */
 
 .rodape-titulo {
   font-weight: 600;
-  font-size: 22px;
+  font-size: 2.2rem;
 }
 
 .rodape-subtitulo {
-  font-size: 20px;
+  font-size: 2rem;
   font-weight: 500;
 }
 
 .rodape-subtitulo2 {
-  font-size: 18px;
+  font-size: 1.8rem;
   font-weight: 600;
 }
 
